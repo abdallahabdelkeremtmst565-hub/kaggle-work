@@ -14,8 +14,9 @@ Kaggle profile: https://www.kaggle.com/abdallahabdelkerem
 | Digit Recognizer | accuracy | 0.98296 | [digit-recognizer](digit-recognizer) |
 | Spaceship Titanic | accuracy | 0.80593 | [spaceship-titanic](spaceship-titanic) |
 | Housing Prices Competition for Kaggle Learn Users | RMSE | 14246.87 | [housing-prices](housing-prices) |
+| House Prices - Advanced Regression Techniques | RMSE (log) | 0.12358 | [house-prices-advanced](house-prices-advanced) |
 | NLP with Disaster Tweets | F1 | 0.79987 | [nlp-disaster-tweets](nlp-disaster-tweets) |
-| Store Sales - Time Series Forecasting | RMSLE | 0.51085 | [store-sales](store-sales) |
+| Store Sales - Time Series Forecasting | RMSLE | 0.46275 | [store-sales](store-sales) |
 
 ## Published notebooks
 
