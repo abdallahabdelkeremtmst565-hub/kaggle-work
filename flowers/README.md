@@ -1,6 +1,7 @@
 # Petals to the Metal - Flower Classification (tpu-getting-started)
 
-Metric: accuracy over 104 flower classes. Chance is 0.0096.
+Metric: accuracy over 104 flower classes. Chance is 0.0096. Best public score:
+**0.44874**.
 
 The competition is built for TPUs and gives tfrecords at 192x192. This account
 cannot use internet in notebooks, so no pretrained weights, and GPU/TPU need the
@@ -15,6 +16,7 @@ Three versions, and the middle one is the useful lesson.
   accuracy climbed from 0.025 to **0.555** and was still rising. Public score
   was still 0.00810, below chance.
 - Version 3 (`cnn_v3.py`): same model, with the submission built correctly.
+  Public **0.44874**, up from chance.
 
 The version 2 score was a row-order bug, not a model problem: predictions were
 assigned to the sample submission by position, and the test tfrecords are not in
