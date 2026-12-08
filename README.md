@@ -11,11 +11,19 @@ Kaggle profile: https://www.kaggle.com/abdallahabdelkerem
 |---|---|---|---|
 | Titanic - Machine Learning from Disaster | accuracy | 0.77511 | [titanic](titanic) |
 | Predicting Employee Attrition (Playground S6E12) | ROC AUC | 0.83644 | [attrition](attrition) |
-| Digit Recognizer | accuracy | 0.91825 | [digit-recognizer](digit-recognizer) |
+| Digit Recognizer | accuracy | 0.98296 | [digit-recognizer](digit-recognizer) |
 | Spaceship Titanic | accuracy | 0.80593 | [spaceship-titanic](spaceship-titanic) |
 | Housing Prices Competition for Kaggle Learn Users | RMSE | 14246.87 | [housing-prices](housing-prices) |
 | NLP with Disaster Tweets | F1 | 0.79987 | [nlp-disaster-tweets](nlp-disaster-tweets) |
 | Store Sales - Time Series Forecasting | RMSLE | 0.51085 | [store-sales](store-sales) |
+
+## Published notebooks
+
+| Notebook | What it does | Score |
+|---|---|---|
+| [attrition-lightgbm-abdullah-abdel-karim](https://www.kaggle.com/code/abdallahabdelkerem/attrition-lightgbm-abdullah-abdel-karim) | LightGBM on the employee attrition playground set | 0.83644 |
+| [spaceship-titanic-abdullah-abdel-karim](https://www.kaggle.com/code/abdallahabdelkerem/spaceship-titanic-abdullah-abdel-karim) | cabin and on-board spending signals, LightGBM | 0.80593 |
+| [digit-recognizer-cnn-abdullah-abdel-karim](https://www.kaggle.com/code/abdallahabdelkerem/digit-recognizer-cnn-abdullah-abdel-karim) | small CNN over 28x28 digits | 0.98296 |
 
 ## Dataset analyses
 
