@@ -15,7 +15,7 @@ Kaggle profile: https://www.kaggle.com/abdallahabdelkerem
 | Spaceship Titanic | accuracy | 0.80593 | [spaceship-titanic](spaceship-titanic) |
 | Housing Prices Competition for Kaggle Learn Users | RMSE | 14246.87 | [housing-prices](housing-prices) |
 | House Prices - Advanced Regression Techniques | RMSE (log) | 0.12358 | [house-prices-advanced](house-prices-advanced) |
-| NLP with Disaster Tweets | F1 | 0.79987 | [nlp-disaster-tweets](nlp-disaster-tweets) |
+| NLP with Disaster Tweets | F1 | 0.80171 | [nlp-disaster-tweets](nlp-disaster-tweets) |
 | Store Sales - Time Series Forecasting | RMSLE | 0.43927 | [store-sales](store-sales) |
 
 ## Published notebooks
