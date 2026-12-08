@@ -7,11 +7,15 @@ Kaggle profile: https://www.kaggle.com/abdallahabdelkerem
 
 ## Results
 
-| Competition | Metric | Score | Folder |
+| Competition | Metric | Public score | Folder |
 |---|---|---|---|
 | Titanic - Machine Learning from Disaster | accuracy | 0.77511 | [titanic](titanic) |
 | Predicting Employee Attrition (Playground S6E12) | ROC AUC | 0.83644 | [attrition](attrition) |
 | Digit Recognizer | accuracy | 0.91825 | [digit-recognizer](digit-recognizer) |
+| Spaceship Titanic | accuracy | 0.80593 | [spaceship-titanic](spaceship-titanic) |
+| Housing Prices Competition for Kaggle Learn Users | RMSE | 14246.87 | [housing-prices](housing-prices) |
+| NLP with Disaster Tweets | F1 | 0.79987 | [nlp-disaster-tweets](nlp-disaster-tweets) |
+| Store Sales - Time Series Forecasting | RMSLE | 0.51085 | [store-sales](store-sales) |
 
 ## How the work runs
 
