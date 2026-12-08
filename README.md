@@ -32,6 +32,7 @@ Kaggle profile: https://www.kaggle.com/abdallahabdelkerem
 | Analysis | Question | Folder |
 |---|---|---|
 | Data Science Job Salaries (607 records, 2020-2022) | What do data roles pay, and what moves the number | [datasets/data-science-salaries](datasets/data-science-salaries) |
+| Netflix catalogue (8,807 titles, snapshot to 2021) | How the catalogue grew, what it is made of, where it comes from | [datasets/netflix-catalogue](datasets/netflix-catalogue) |
 
 ## How the work runs
 
