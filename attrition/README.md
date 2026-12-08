@@ -1,19 +1,17 @@
-# Predicting Employee Attrition - Playground Series S6E12
+# Predicting Employee Attrition (Playground S6E12)
 
-Metric: ROC AUC. Public score: **0.83644**.
+Metric: ROC AUC. Best public score: **0.83644** (submission ref 59523096).
 
-The target is the probability that an employee leaves. 29 features, mostly
-workplace measures: burnout, engagement, manager support, salary growth,
-tenure, overtime.
+A synthetic HR table, about 700k training rows. Three attempts:
 
-Model: LightGBM, 63 leaves, learning rate 0.05, bagging and feature sampling at
-0.8. The script tunes the number of trees on a 15% holdout (AUC 0.83579) and
-then refits on all rows.
+- `train_lgbm.py` - LightGBM on the raw columns, 5-fold CV. Public 0.83644.
+- a second version with interaction features: public 0.83612, slightly worse.
+- `train_lgbm_v3.py` - ratio and stress features: income per job level, income
+  per year worked, promotion stagnation, salary hike times tenure, burnout
+  times engagement, burnout minus work-life balance, overtime share, prior
+  companies per year worked, commute per income, training hours per year.
+  4-fold out-of-fold AUC 0.8348, public 0.83621.
 
-What carries the signal: burnout score and engagement score dominate, then
-manager support and salary hike. Tenure features matter far less, which is the
-interesting part - how people feel about the job predicts leaving better than
-how long they have been there.
-
-Run: `python train_lgbm.py` with `train.csv` and `test.csv` in the same folder
-(from the competition's Data page).
+The first version is still the best public score. The engineered features look
+sensible but they do not beat plain columns on this data, and that is written
+down rather than hidden.
