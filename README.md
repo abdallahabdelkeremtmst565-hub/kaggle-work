@@ -17,6 +17,12 @@ Kaggle profile: https://www.kaggle.com/abdallahabdelkerem
 | NLP with Disaster Tweets | F1 | 0.79987 | [nlp-disaster-tweets](nlp-disaster-tweets) |
 | Store Sales - Time Series Forecasting | RMSLE | 0.51085 | [store-sales](store-sales) |
 
+## Dataset analyses
+
+| Analysis | Question | Folder |
+|---|---|---|
+| Data Science Job Salaries (607 records, 2020-2022) | What do data roles pay, and what moves the number | [datasets/data-science-salaries](datasets/data-science-salaries) |
+
 ## How the work runs
 
 Plain Python: pandas for the data, LightGBM or scikit-learn for the models,
