@@ -1,13 +1,16 @@
 # Titanic - Machine Learning from Disaster
 
-Metric: accuracy. Public score: **0.77511**.
+Metric: accuracy. Public score: **0.77511** (first model), 0.77033 (second).
 
-Classic starter competition. Features built from the raw columns: sex, class,
-age (median-filled), fare, embarked, family size, travelling alone, whether a
-cabin was recorded, and the title parsed out of the name (Mr / Mrs / Miss /
-Master / rare).
+`train_model.py` is the first attempt, `train_lgbm_v2.py` the second. The
+second adds what the first was missing: title from the name, deck letter and
+cabin count from the cabin, family size and an alone flag, fare per person, and
+age filled from the median of the passenger's title and class.
 
-Model: LightGBM, 5-fold cross-validation, out-of-fold AUC 0.856. Survived is
-predicted at a 0.5 probability cut.
+Model: LightGBM, 10-fold cross-validation, out-of-fold AUC 0.874, out-of-fold
+accuracy 0.7553.
 
-Run: `python train_lgbm.py` with `train.csv` and `test.csv` in the same folder.
+The second model scored 0.77033 against the first's 0.77511, so the first is
+the one that counts. On a 418-row public leaderboard a difference that small is
+noise rather than a real regression, but it is a regression all the same and it
+is recorded here rather than dropped.
