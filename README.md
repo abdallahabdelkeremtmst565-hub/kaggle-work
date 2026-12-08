@@ -17,7 +17,7 @@ Kaggle profile: https://www.kaggle.com/abdallahabdelkerem
 | House Prices - Advanced Regression Techniques | RMSE (log) | 0.12199 | [house-prices-advanced](house-prices-advanced) |
 | NLP with Disaster Tweets | F1 | 0.80171 | [nlp-disaster-tweets](nlp-disaster-tweets) |
 | Store Sales - Time Series Forecasting | RMSLE | 0.43927 | [store-sales](store-sales) |
-| Petals to the Metal (flower classification) | accuracy | 0.00925 v1 (chance), v2 pending | [flowers](flowers) |
+| Petals to the Metal (flower classification) | accuracy | 0.44874 | [flowers](flowers) |
 
 ## Published notebooks
 
